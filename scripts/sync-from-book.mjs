@@ -3,7 +3,7 @@
 // drifts from the book. Needs pandoc and python3 for the Word files.
 //
 // Usage: npm run sync -- "/path/to/Firewall Book"
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 
@@ -150,6 +150,12 @@ const zoneRows = appE['Zone-Based Policy Structure']
 	.map((l) => l.slice(1, -1).split('|').map((c) => csvCell(c.trim())).join(','));
 writeFileSync(join(DL, 'zone-based-policy-structure.csv'), zoneRows.join('\r\n') + '\r\n');
 console.log(`-> ${DL}/zone-based-policy-structure.csv`);
+
+// The Chapter 8 proportional risk score calculator is built as a workbook in the
+// manuscript's companion folder; copy it as is.
+const WORKBOOK = 'proportional-risk-score-workbook.xlsx';
+copyFileSync(join(book, 'companion', WORKBOOK), join(DL, WORKBOOK));
+console.log(`companion/${WORKBOOK} -> ${DL}/${WORKBOOK}`);
 
 // The Chapter 15 self-assessment drives the interactive page, so extract its
 // sections, statements, and stage bands rather than copying them by hand.
