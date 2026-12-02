@@ -53,4 +53,4 @@ Use this as the record for any firewall rule change, one per change. Capture it 
 | Date | [Date] |
 | Post-change verification | [Result of connectivity / impact check] |
 
-For the full policy behind this record, covering change categories, risk classification, roles, approval workflow, and compliance mapping, see the companion IT Change Management Policy template, which you can download from [firewallpolicybook.com/downloads](https://firewallpolicybook.com/downloads/).
+The full policy behind this record, covering change categories, risk classification, approvals, and compliance mapping, is the companion IT Change Management Policy template at [firewallpolicybook.com/downloads](https://firewallpolicybook.com/downloads/).
