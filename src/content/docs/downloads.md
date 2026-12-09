@@ -3,7 +3,7 @@ title: Downloads
 description: Templates, checklists, and a risk score workbook from Firewall Policy Management in Modern Security Operations, in Word, Markdown, and Excel.
 ---
 
-You may adapt these templates for use in your own organization. Every template comes in two formats. Word is the one to open if you will edit the document, track changes, and circulate it for approval. Markdown suits teams that keep policy in Git or a wiki next to their configuration.
+These downloads accompany the book, which is available in PDF and EPUB on [Leanpub](https://leanpub.com/firewallpolicymanagementbook) with a free sample. You may adapt these templates for use in your own organization. Every template comes in two formats. Word is the one to open if you will edit the document, track changes, and circulate it for approval. Markdown suits teams that keep policy in Git or a wiki next to their configuration.
 
 | Template | From the book | Download |
 | :-- | :-- | :-- |

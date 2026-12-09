@@ -7,9 +7,13 @@ hero:
   image:
     file: ../../assets/cover.png
   actions:
+    - text: Get the book
+      link: https://leanpub.com/firewallpolicymanagementbook
+      icon: external
     - text: Take the self-assessment
       link: self-assessment/
       icon: right-arrow
+      variant: secondary
     - text: Downloads
       link: downloads/
       variant: minimal
@@ -18,6 +22,10 @@ hero:
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 <CardGrid>
+	<Card title="The book" icon="star">
+		PDF and EPUB on Leanpub, with a free sample of the first three chapters and every future update included. The paperback follows on Amazon.
+		[Get the book on Leanpub](https://leanpub.com/firewallpolicymanagementbook)
+	</Card>
 	<Card title="Self-assessment" icon="seti:checkbox">
 		Score your program on 15 statements and see where it sits on the four-stage maturity model.
 		[Take the self-assessment](self-assessment/)

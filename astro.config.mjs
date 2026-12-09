@@ -20,6 +20,7 @@ export default defineConfig({
 				{ icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/mauriziom/' },
 			],
 			sidebar: [
+				{ label: 'Get the book', link: 'https://leanpub.com/firewallpolicymanagementbook', attrs: { target: '_blank', rel: 'noopener' } },
 				{
 					label: 'Use the book',
 					items: [
